@@ -6,3 +6,7 @@ else:
     print("The division of", a, "by 3 is impossible.")
 
 # write a code that checks whether a given number is divisible by 3.
+
+# other method:
+d = 5
+print (d % 3 == 0)
