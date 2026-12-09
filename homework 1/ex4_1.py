@@ -5,3 +5,5 @@ while i < 200:
     i += 1
 
 # write a code that prints "ha" 200 times.
+
+print("ha" * 200)

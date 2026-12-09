@@ -11,3 +11,5 @@ elif not presence:
     print ("There is no letter z in", w)
 
 # write a code that checks whether there is a letter z in Python.
+
+print ("z" in "Python")
