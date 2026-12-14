@@ -26,7 +26,7 @@ print ("First number below 100000 that's divisible by 9999 is", i)
 # ex 2
 # 'Men her gun Python oyrenirem' bu stringin saitlər çıxarılmış vəziyyətini konsolda göstərin.
 
-sent = "E Men her gun Python oyrenirem"
+sent = "Men her gun Python oyrenirem"
 i = 0
 saitler = "aeiou"
 
