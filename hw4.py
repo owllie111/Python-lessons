@@ -38,11 +38,11 @@ while i < len (sent):
     i += 1
 
 # second method
-parsed_sent = list()
+parsed_sent = ""
 while i < len (sent):
     if saitler.find(sent[i].lower(), 0, len(saitler)) != -1:
         i += 1
         continue
     parsed_sent += sent[i]
     i += 1
-print (str(parsed_sent))
+print (parsed_sent)
