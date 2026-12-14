@@ -28,9 +28,10 @@ print ("First number below 100000 that's divisible by 9999 is", i)
 
 sent = "E Men her gun Python oyrenirem"
 i = 0
+saitler = "aeiou"
 
 while i < len (sent):
-    if sent[i].lower() == 'a' or sent[i].lower() == 'e' or sent[i].lower() == 'o' or sent[i].lower() == 'i' or sent[i].lower() == 'u':
+    if sent[i].lower() in saitler:
         i += 1
         continue
     print (sent[i])
