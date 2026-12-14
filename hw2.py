@@ -71,7 +71,7 @@ print (f"Division by 7: {num % 7 == 0}\nDivision by 3: {num % 3 == 0}\nDivision 
 # The subsequent 7 characters must consist exclusively of digits.
 
 id = "AZE4837492"
-if id[:3].isalpha() and id[:3].isupper() and id[3:].isdigit():
+if len(id) == 10 and id[:3].isalpha() and id[:3].isupper() and id[3:].isdigit():
     print("the id is valid.")
 else:
     print("the id is invalid.")
