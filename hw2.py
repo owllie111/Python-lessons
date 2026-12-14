@@ -70,6 +70,12 @@ print (f"Division by 7: {num % 7 == 0}\nDivision by 3: {num % 3 == 0}\nDivision 
 # The first 3 characters must be an abbreviation for a country (e.g., AZE, TUR, USA). These abbreviations must consist of uppercase English letters. 
 # The subsequent 7 characters must consist exclusively of digits.
 
+id = "AZE4837492"
+if id[:3].isalpha() and id[:3].isupper() and id[3:].isdigit():
+    print("the id is valid.")
+else:
+    print("the id is invalid.")
+
 # ------------------------------------------------------------------------------------------------------------------------
 # ex 8
 # Bank sistemi hazılayrsınız və istifadəçinin aldığı kredit miqdarına görə ödəyəcəyi yekun borcu hesablamalsınız. Faizlər aşağıdakı kimidir:
@@ -80,3 +86,25 @@ print (f"Division by 7: {num % 7 == 0}\nDivision by 3: {num % 3 == 0}\nDivision 
 # 200000 - 500000 AZN arası 2 faiz
 # 500000 AZN yuxarısında kredit verilmir
 # Örnək hesablama 13000 kredit alan şəxs yekunda 13520 AZN ödəniş edəcək
+# You are developing a banking system and need to calculate the total debt a user must repay based on the loan amount they receive. The interest rates are as follows:
+# Loans under 2,000 AZN are not granted.
+# 5% for amounts between 2,000 and 10,000 AZN.
+# 4% for amounts between 10,000 and 50,000 AZN.
+# 3% for amounts between 50,000 and 200,000 AZN.
+# 2% for amounts between 200,000 and 500,000 AZN.
+# Loans above 500,000 AZN are not granted.
+# Example calculation: A person who takes out a loan of 13,000 AZN will pay a total of 13,520 AZN.
+
+loan = int(input("İstediyiniz kredit meblegini daxil edin (AZN): "))
+if loan < 2000:
+    print("Kreditiniz cox asagidir, ala bilmezsiz.")
+elif loan in range(2000, 10000):
+    print(f"Kredit muracietiniz qebul edilib. {loan * 1.05} AZN qaytarmalisiniz.")
+elif loan in range(10000, 50000):
+    print(f"Kredit muracietiniz qebul edilib. {loan * 1.04} AZN qaytarmalisiniz.")
+elif loan in range(50000, 200000):
+    print(f"Kredit muracietiniz qebul edilib. {loan * 1.03} AZN qaytarmalisiniz.")
+elif loan in range(200000, 500000):
+    print(f"Kredit muracietiniz qebul edilib. {loan * 1.02} AZN qaytarmalisiniz.")
+else:
+    print("Kreditiniz cox yuxaridir, ala bilmezsiz.")
