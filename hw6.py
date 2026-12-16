@@ -18,10 +18,15 @@ ferma.insert(0, 'keci')
 
 # Fermanın yarısını dinamik bir şəkildə silin
 num = len (ferma) / 2
+# first method:
 i = 0
 while i < num:
     ferma.pop()
     i += 1
+
+# second method:
+del ferma[:num]
+
 
 # ------------------------------------------------------------------------------------------------------------------------
 # ex 2
@@ -31,13 +36,7 @@ elave = ['at', 'qoyun', 'inek', 'inek', 'qoyun']
 ferma.extend (elave)
 
 # Fermadakı heyvanları 3 qatına çıxarın
-bigger_farm = list()
-i = 0
-while i < 3:
-    bigger_farm.extend (ferma)
-    i +=1
-ferma = bigger_farm
-print (ferma)
+ferma = ferma * 3
 
 # Fermadakı heyvanları tərsinə sıralayın
 ferma.reverse()
@@ -77,6 +76,7 @@ print (odd_nums)
 
 # numbers = [10.2, -32, -5.45, 32, 7, 43, -24.06, -4, -6.33, 62] list içərisindəki ən böyük və ən kiçik ədədi dinamik şəkildə tapın.
 numbers = [10.2, -32, -5.45, 32, 7, 43, -24.06, -4, -6.33, 62]
+# this can be true in any language other than python:
 nums = [0, 0]
 for i in range (0, len (numbers)):
     for j in range (0, len (numbers) - i):
@@ -87,6 +87,8 @@ for i in range (0, len (numbers)):
             if numbers[i] < nums[1]:
                 nums[1] = numbers[i]
 print(nums)
+
+print (max)
 
 # ------------------------------------------------------------------------------------------------------------------------
 # ex 5

@@ -48,5 +48,6 @@ vowels = "aeuio"
 parsed_sent = ""
 for letter in "Men her gun Python oyrenirem":
     if vowels.find (letter.lower(), 0, len (vowels)) != -1:
-        parsed_sent += letter
-print (parsed_sent)
+        continue
+    parsed_sent += letter
+print (parsed_sent[::-1])

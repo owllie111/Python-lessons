@@ -108,3 +108,31 @@ elif loan in range(200000, 500000):
     print(f"Kredit muracietiniz qebul edilib. {loan * 1.02} AZN qaytarmalisiniz.")
 else:
     print("Kreditiniz cox yuxaridir, ala bilmezsiz.")
+
+# ------------------------------------------------------------------------------------------------------------------------
+# ex 10
+# 1)Istifadecinin sifresinin duzgun olub olmadigini yoxlayan kod yazin.
+# Sifre asagidaki qaydalara uymalidir.
+# Eger uymazsa istifadeciye sehvini print ederek bildirin :
+# a)En az 8 en cox 40 xarakterden ibarek olmalidir.
+# b)ancaq ingilis sriftlerinden ibaret olmalidir
+# c)Ancaq herf ve reqemlerden ibaret olmalidir.
+# d)Mutleq sekilde 1 boyuk ve 1 kicik herf olmalidir.
+# e)Mutleq sekilde 1 herf ve en az 1 reqem olmalidir.
+
+latin_letters = "abcdefghijklmnopqrstuvwxyz"
+password = input("Set up your password: ")
+if len (password) not in range (8, 41):
+    print ("Error! Password must be between 8 and 40 characters.")
+else:
+    if not password.isalnum():
+        print ("Error! Password must consist of letters and numbers only.")
+    else:
+        letters = ""
+        numbers = ""
+        for c in password:
+            if c.isalpha(): letters += c
+            else: numbers += c
+        for char in letters:
+            if char.lower() not in latin_letters:
+                print ("Error! Password must consist of only English characters.")
