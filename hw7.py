@@ -13,7 +13,7 @@ users = [
 # əgər hər şey qaydasındadırsa “filankes giriş etdiniz” deyin
 
 correct_username = False
-user = 0
+user = None
 username = input("Enter your username: ")
 for i in range(0, len(users)):
     if users[i].get('username') == username:
@@ -86,4 +86,3 @@ shop = {
 # Məhsulların qiymətini 30% artırıb yeni qiymətləri mağazaya əlavə edin.
 
 product = input("Search for a product: ")
-print(product.setdefault(f"{product}"))
