@@ -68,6 +68,12 @@ info.pop()
 info.append(25)
 print(info)
 
+# Yuxarıdakı arrayı dinamik olaraq ["Resul Serifov", 25] vəziyyətinə gətirin
+
+info=[' '.join(info[:2]),25]
+
+print(info)
+
 # ------------------------------------------------------------------------------------------------------------------------
 # ex 4
 # Aşağıdakı datada məhsulların ad və qiymətləri qeyd olunmuşdur.
@@ -85,4 +91,22 @@ shop = {
 # Mağazada nə qədər məhsul olduğunu göstərin
 # Məhsulların qiymətini 30% artırıb yeni qiymətləri mağazaya əlavə edin.
 
-product = input("Search for a product: ")
+productName = input("Mehsulun adini daxil edin: ")
+searchProductName = None
+
+for key, value in shop.items():
+    if key == productName:
+        searchProductName = value
+        print(value)
+if not searchProductName:
+    print("Mehsul tapilmadi ")
+
+shop.update({'ball':73,'mouse':150})
+print(shop)
+
+print(len(shop))
+
+for item,qiymet in shop.items():
+    shop[item]=qiymet*1.3
+
+print(shop)
