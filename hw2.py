@@ -130,9 +130,49 @@ else:
     else:
         letters = ""
         numbers = ""
+        lower = 0
+        upper = 0
         for c in password:
             if c.isalpha(): letters += c
             else: numbers += c
-        for char in letters:
-            if char.lower() not in latin_letters:
+        if not password.isalnum():
+            print ("Error! Password must contain at least one letter and one number characters.")
+        else:
+            non_eng_counter = 0
+            for char in letters:
+                if char.lower() not in latin_letters:
+                    non_eng_counter += 1
+                if char.isupper(): upper += 1
+                if char.islower(): lower += 1
+            if non_eng_counter > 0:
                 print ("Error! Password must consist of only English characters.")
+            else:
+                if upper == 0 or lower == 0:
+                    print ("Error! Password must contain at least 1 uppercase letter and 1 lowercase letter.")
+                else:
+                    print ("Password has been successfully set up!")
+
+# 2)(Orta) Istifadeciden nomre isteyen bir proqram hazirlayin.
+# Nomreler +994 ile baslamali ve uzunlugu 13 ededden ibaret olmalidir.
+# Ilk xarakteri olan + cixmaq sertile ile ancaq ededlerden ibaret olmalidir
+
+nomre = input("Nomrenizi daxil edin: ")
+if not nomre[1:].isdigit():
+    print("Error! Nomreniz ancaq ededlerden ibaret olmalidir.")
+else:
+    if nomre[0:3] != '+994' and len(nomre) != 13:
+        print("Error! Nomreniz etibarli deyil.")
+    else: 
+        print("Tebrikler! Nomreniz daxil olunub.")
+
+# 3-cu sual 
+# Metni daxil edin :sehvelerden xosuma gelen sehve bu sehvedir
+# deyismek istediyin sozu daxil edin :sehve
+# neye deyismek istediyinizi girin:sehife
+# netice:sehifelerden xosuma gelen sehife bu sehifedir
+
+deyer = "sehvelerden xosuma sehve bu sehvedir"
+soz = "sehve"
+deyishme = "sehife"
+deyer = deyer.replace(soz, deyishme)
+print(deyer)
