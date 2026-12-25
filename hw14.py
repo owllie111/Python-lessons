@@ -26,10 +26,11 @@ chstr('Kitabi sehve-sehve oxumalisan ki, orgenesen', sehve = 'sehife', orgen = '
 # birinci argument ilk qiymeti, ikinci argument ise yeni qiymeti gosterir. yeni qiymetin ilkinden nece faiz ferqlendiyini print eden funksiya duseldin.
 
 def find_percent(kohne, yeni):
+    faiz = abs((yeni - kohne) / kohne)
     if yeni > kohne:
-        print(f"qiymet {(yeni - kohne) / kohne:.0%} artmisdir")
+        print(f"qiymet {faiz:.0%} artmisdir")
     elif yeni < kohne:
-        print(f"qiymet {(kohne - yeni) / kohne:.0%} azalmisdir")
+        print(f"qiymet {faiz:.0%} azalmisdir")
     else:
         print("qiymet deyishmemisdir")
 
