@@ -49,8 +49,8 @@ big_dif_sml([6, 3, 8, 9, 2])
 # ex 5
 # uc reqemli ededleri soze ceviren bir funksiya hazirlayin. 
 
-def eded_cevir(eded):
-    reqemler = {
+eded_adlari = {
+    0: {
         "1": "bir",
         "2": "iki",
         "3": "uc",
@@ -60,8 +60,8 @@ def eded_cevir(eded):
         "7": "yeddi",
         "8": "sekkiz",
         "9": "doqquz"
-    }
-    onluq_kesrler = {
+    },
+    1: {
         "1": "on",
         "2": "iyirmi",
         "3": "otuz",
@@ -71,12 +71,45 @@ def eded_cevir(eded):
         "7": "yetmis",
         "8": "seksen",
         "9": "dogsan"
+    },
+    2: {
+        "1": "yuz",
+        "2": "iki yuz",
+        "3": "uc yuz",
+        "4": "dord yuz",
+        "5": "bes yuz",
+        "6": "alti yuz",
+        "7": "yeddi yuz",
+        "8": "sekkiz yuz",
+        "9": "doqquz yuz"
     }
-    eded = str(eded)
-    cevirilmis_eded = reqemler[eded[0]] + " " + "yuz " + onluq_kesrler[eded[1]] + " " + reqemler[eded[2]]
-    print(cevirilmis_eded)
+}
 
-eded_cevir(658)
+def eded_cevir(eded):
+    eded = str(eded)
+    cevirilmis_eded = eded_adlari[2][eded[0]] + " " + eded_adlari[1][eded[1]] + " " + eded_adlari[0][eded[2]]
+    return cevirilmis_eded
+
+print(eded_cevir(658))
+
+#     0:{1:'bir',2:"iki",3:"uc",4:"dord",5:"bes",6:"alti",7:"yeddi",8:"sekkiz",9:"doqquz"},
+#     1:{1:'on',2:"iyirmi",3:"otuz",4:"qirx",5:"elli",6:"altmis",7:"yetmis",8:"seksen",9:"doxsan"},
+#     2:{1:'yuz',2:"ikiyuz",3:"ucyuz",4:"dordyuz",5:"besyuz",6:"altiyuz",7:"yeddiyuz",8:"sekkizyuz",9:"doqquzyuz"},
+#     3:{1:'min',2:"ikimin",3:"ucmin",4:"dordmin",5:"besmin",6:"altimin",7:"yeddimin",8:"sekkizmin",9:"doqquzmin"},
+
+# }
+
+# def get_number_name(eded):
+#     revnum=str(eded)[::-1]
+#     result=' '
+#     for index, digit in enumerate(revnum):
+#         if digit =='0':
+#             continue
+#         word=eded_ad.get(index).get(int(digit))
+#         result=word+""+result
+#     return result
+
+# print(get_number_name(2402))
 
 # ------------------------------------------------------------------------------------------------------------------------
 # ex 6
